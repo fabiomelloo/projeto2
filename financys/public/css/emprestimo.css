@@ -1,0 +1,46 @@
+.pesquisa {
+    border: none;
+    overflow-y: none;
+    position: absolute;
+    list-style: none;
+    width: 95%;
+    text-decoration: none;
+}
+.campo{
+    border-bottom: 1px solid #e3dbdb;
+    background-color: white;
+    text-decoration: none;
+    color: black;
+    height: auto;
+}
+
+.campo li {
+    border-bottom: 1px solid #e6e3e3;
+    background-color: white;
+    padding: 10px;
+    margin: 0;
+    text-decoration: none;
+    color: black;
+}
+
+.campo li:hover {
+    background-color: rgb(230, 230, 230);
+    padding: 10px;
+    margin: 0;
+    text-decoration: none;
+    color: rgb(31, 31, 31);
+}
+
+.campo li a:hover {
+    text-decoration: none;
+    color: black;
+}
+
+.depois_pesquisa {
+    border-bottom: 1px solid #e3dbdb;
+    overflow-y: none;
+    position: absolute;
+    list-style: none;
+    width: 90%;
+    text-decoration: none;
+}
